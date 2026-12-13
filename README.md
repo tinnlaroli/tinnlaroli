@@ -120,7 +120,8 @@ tinnlaroli:
 Escribo sobre lo que aprendo construyendo. Lo último en [tinnlaroli.dev/blog](https://tinnlaroli.dev/blog/):
 
 <!-- BLOG-POST-LIST:START -->
-- **[Cómo rehice mi portafolio con Astro](https://tinnlaroli.dev/blog/como-rehice-mi-portafolio/)** <sub>· 12/12/2026</sub><br><sub>Rutas bilingües, imágenes optimizadas, accesibilidad y algunos detalles interactivos. Lo que cambié y por qué.</sub><!-- BLOG-POST-LIST:END -->
+- **[Cómo rehice mi portafolio con Astro](https://tinnlaroli.dev/blog/como-rehice-mi-portafolio/)** <sub>· 12/12/2026</sub><br><sub>Rutas bilingües, imágenes optimizadas, accesibilidad y algunos detalles interactivos. Lo que cambié y por qué.</sub>
+<!-- BLOG-POST-LIST:END -->
 
 ---
 
