@@ -1,5 +1,8 @@
 <!-- Banner animado: se genera con `node scripts/generate.mjs` -->
-<a href="https://tinnlaroli.dev"><img alt="Soy Martín Lara Olivares (@tinnlaroli) · Código que deja huella" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/header-dark.svg#gh-dark-mode-only" width="100%"></a><a href="https://tinnlaroli.dev"><img alt="Soy Martín Lara Olivares (@tinnlaroli) · Código que deja huella" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/header-light.svg#gh-light-mode-only" width="100%"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/header-dark.svg">
+  <img alt="Soy Martín Lara Olivares (@tinnlaroli) · Código que deja huella" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/header-light.svg" width="100%">
+</picture>
 
 <p align="center">
   <a href="https://tinnlaroli.dev"><img alt="Portafolio" src="https://img.shields.io/badge/tinnlaroli.dev-portafolio-bc8cff?style=for-the-badge&labelColor=0d1117&logo=astro&logoColor=bc8cff"></a>
@@ -44,18 +47,18 @@ tinnlaroli:
 <table>
   <tr>
     <td width="50%">
-      <a href="https://tinnlaroli.dev/proyectos/welltur/"><img alt="WELLTUR · Recomendaciones de bienestar" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/projects/welltur-dark.svg#gh-dark-mode-only" width="100%"></a><a href="https://tinnlaroli.dev/proyectos/welltur/"><img alt="WELLTUR · Recomendaciones de bienestar" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/projects/welltur-light.svg#gh-light-mode-only" width="100%"></a>
+      <a href="https://tinnlaroli.dev/proyectos/welltur/"><img alt="WELLTUR · Recomendaciones de bienestar" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/projects/welltur-dark.svg" width="100%"></a>
     </td>
     <td width="50%">
-      <a href="https://tinnlaroli.dev/proyectos/smartur/"><img alt="SMARTUR · Plataforma digital" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/projects/smartur-dark.svg#gh-dark-mode-only" width="100%"></a><a href="https://tinnlaroli.dev/proyectos/smartur/"><img alt="SMARTUR · Plataforma digital" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/projects/smartur-light.svg#gh-light-mode-only" width="100%"></a>
+      <a href="https://tinnlaroli.dev/proyectos/smartur/"><img alt="SMARTUR · Plataforma digital" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/projects/smartur-dark.svg" width="100%"></a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://tinnlaroli.dev/proyectos/mdsystems/"><img alt="MDSystems · Automatización de altas en un ERP" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/projects/mdsystems-dark.svg#gh-dark-mode-only" width="100%"></a><a href="https://tinnlaroli.dev/proyectos/mdsystems/"><img alt="MDSystems · Automatización de altas en un ERP" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/projects/mdsystems-light.svg#gh-light-mode-only" width="100%"></a>
+      <a href="https://tinnlaroli.dev/proyectos/mdsystems/"><img alt="MDSystems · Automatización de altas en un ERP" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/projects/mdsystems-dark.svg" width="100%"></a>
     </td>
     <td width="50%">
-      <a href="https://tinnlaroli.dev/proyectos/kalev/"><img alt="KALEV · App educativa" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/projects/kalev-dark.svg#gh-dark-mode-only" width="100%"></a><a href="https://tinnlaroli.dev/proyectos/kalev/"><img alt="KALEV · App educativa" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/projects/kalev-light.svg#gh-light-mode-only" width="100%"></a>
+      <a href="https://tinnlaroli.dev/proyectos/kalev/"><img alt="KALEV · App educativa" src="https://raw.githubusercontent.com/tinnlaroli/tinnlaroli/main/assets/projects/kalev-dark.svg" width="100%"></a>
     </td>
   </tr>
 </table>
