@@ -1,0 +1,26 @@
+name: Últimas entradas del blog
+
+on:
+  schedule:
+    - cron: "0 */12 * * *" # dos veces al día
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Traer las entradas de tinnlaroli.dev
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://tinnlaroli.dev/blog/rss.xml"
+          max_post_count: 4
+          date_format: "dd/mm/yyyy"
+          template: "- **[$title]($url)** <sub>· $date</sub><br><sub>$description</sub>$newline"
+          commit_message: "Actualizar entradas del blog"
+          committer_username: "tinnlaroli"
+          committer_email: "tinnlaroli@users.noreply.github.com"

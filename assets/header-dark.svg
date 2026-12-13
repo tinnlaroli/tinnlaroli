@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Soy Martín Lara Olivares (@tinnlaroli) · Código que deja huella">
+  <title>Martín Lara Olivares · @tinnlaroli</title>
+  <style>
+  .draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw var(--d) cubic-bezier(.22,1,.36,1) var(--t) forwards; }
+  .pop { transform-box: fill-box; transform-origin: center; transform: scale(0); animation: pop .5s cubic-bezier(.34,1.56,.64,1) var(--t) forwards; }
+  .cursor { opacity: 0; animation: show .01s linear 3.05s forwards; }
+  .wink { transform-box: fill-box; transform-origin: center; animation: wink 4.5s ease-in-out 3.4s infinite; }
+  .fade { opacity: 0; animation: fade .8s ease-out var(--t) forwards; }
+  .pulse { animation: pulse 2s ease-in-out infinite; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes pop { 70% { transform: scale(1.18); } to { transform: scale(1); } }
+  @keyframes show { to { opacity: 1; } }
+  @keyframes fade { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  @keyframes wink { 0%, 12%, 100% { transform: scale(1, 1); } 5%, 8% { transform: scale(1.15, .12); } }
+  @keyframes pulse { 50% { opacity: .35; } }
+  @media (prefers-reduced-motion: reduce) { .draw, .pop, .cursor, .wink, .fade, .pulse { animation: none; stroke-dashoffset: 0; transform: none; opacity: 1; } }</style>
+  
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#21262d"/></pattern>
+    <linearGradient id="grad" gradientUnits="userSpaceOnUse" x1="50" y1="500" x2="470" y2="60">
+      <stop offset="0" stop-color="#8a3ffc"/><stop offset=".45" stop-color="#1f9be6"/><stop offset=".75" stop-color="#2bbf8a"/><stop offset="1" stop-color="#3fb950"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0" x2="1"><stop offset=".55" stop-color="#0d1117" stop-opacity="0"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="1199" height="419" rx="24" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="1" width="1198" height="418" rx="24" fill="url(#dots)"/>
+
+  <g class="fade" style="--t:.1s">
+    <rect x="64" y="56" width="352" height="38" rx="19" fill="#161b22" stroke="#30363d"/>
+    <circle class="pulse" cx="88" cy="75" r="6" fill="#3fb950"/>
+    <text x="104" y="80.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Abierto a colaborar</text>
+    <text x="262" y="80.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8d96a0">· Córdoba, Veracruz, MX</text>
+  </g>
+  <text class="fade" style="--t:.25s" x="64" y="140" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#e6edf3">Código que deja huella <tspan fill="#d2a8ff">en personas.</tspan></text>
+  <text class="fade" style="--t:.4s" x="60" y="232" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="-3" fill="#e6edf3">SOY</text>
+  <text class="fade" style="--t:.55s" x="60" y="320" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="-3" fill="#bc8cff">MARTÍN</text>
+  <text class="fade" style="--t:.7s" x="64" y="366" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" fill="#e6edf3"><tspan font-weight="700">Lara Olivares</tspan><tspan fill="#8d96a0">  ·  @tinnlaroli</tspan></text>
+
+  
+  <g transform="translate(800 40) scale(0.6)">
+    <g class="ink" fill="none" stroke="#e6edf3" stroke-linecap="round" stroke-linejoin="round" stroke-width="15">
+      <path class="draw" style="--t:.1s;--d:.7s" pathLength="1" d="M245 122 H48 Q32 122 32 138 V310"/>
+      <path class="draw" style="--t:.5s;--d:.35s" pathLength="1" d="M100 160 Q84 160 84 176 V196 Q84 207 74 207 Q84 207 84 218 V238 Q84 254 100 254"/>
+      <path class="draw" style="--t:2s;--d:.45s" pathLength="1" d="M232 368 V492 H310"/>
+      <path class="draw" style="--t:2.3s;--d:.4s" pathLength="1" d="M350 492 H432 V436"/>
+      <path class="draw" style="--t:2.15s;--d:.35s" pathLength="1" d="M412 206 V346"/>
+      <rect class="draw" style="--t:2.45s;--d:.45s" pathLength="1" x="388" y="348" width="80" height="60" rx="3"/>
+      <g class="wink"><path class="draw" style="--t:2.75s;--d:.3s" pathLength="1" d="M146 185 L180 206 L146 228"/></g>
+      <path class="cursor" stroke-width="17" d="M196 250 H243"/>
+    </g>
+    <circle class="pop" style="--t:.6s" cx="32" cy="358" r="8" fill="#e6edf3"/>
+    <circle class="pop" style="--t:.7s" cx="32" cy="398" r="8" fill="#e6edf3"/>
+    <g fill="none" stroke="url(#grad)" stroke-linecap="round" stroke-width="17">
+      <path class="draw" style="--t:1.2s;--d:.4s" pathLength="1" d="M66 486 L215 360"/>
+      <path class="draw" style="--t:1.55s;--d:.4s" pathLength="1" d="M249 330 L395 199"/>
+      <path class="draw" style="--t:1.9s;--d:.3s" pathLength="1" d="M422 162 L458 86"/>
+    </g>
+    <polygon class="pop" style="--t:2.15s" points="430,50 498,6 494,84" fill="#3fb950" stroke="#3fb950" stroke-width="6" stroke-linejoin="round"/>
+    <g stroke-width="15" fill="#0d1117">
+      <circle class="pop" style="--t:1.05s" cx="50" cy="500" r="24" stroke="#8a3ffc"/>
+      <circle class="pop" style="--t:1.5s" cx="232" cy="345" r="24" stroke="#1f9be6"/>
+      <circle class="pop" style="--t:1.85s" cx="412" cy="183" r="24" stroke="#2bbf8a"/>
+      <circle class="pop" style="--t:2.4s" cx="330" cy="492" r="19" stroke="#e0a00e"/>
+    </g>
+  </g>
+  <text class="fade" style="--t:2.9s" x="955" y="388" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-1" fill="#e6edf3">tinnlaroli<tspan fill="#58a6ff">.dev</tspan></text>
+</svg>

@@ -1,0 +1,27 @@
+name: Regenerar banner y tarjetas
+
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/generate.mjs"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/generate.mjs
+      - name: Guardar cambios si los hay
+        run: |
+          git config user.name "tinnlaroli"
+          git config user.email "tinnlaroli@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || (git commit -m "Regenerar SVG del perfil" && git push)

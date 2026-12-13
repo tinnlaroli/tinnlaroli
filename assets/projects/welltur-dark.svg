@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="WELLTUR: Recomendaciones de bienestar pensadas para personas reales y destinos locales.">
+  <title>WELLTUR</title>
+  <style>
+    .in { opacity: 0; animation: in .7s cubic-bezier(.22,1,.36,1) var(--t) forwards; }
+    .bar { transform-origin: left; transform: scaleX(0); animation: grow .9s cubic-bezier(.22,1,.36,1) .1s forwards; }
+    @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .in, .bar { animation: none; opacity: 1; transform: none; } }
+  </style>
+  <rect x=".5" y=".5" width="599" height="299" rx="20" fill="#0d1117" stroke="#30363d"/>
+  <path d="M1 50 H599" stroke="#30363d"/>
+  <circle cx="30" cy="25" r="6" fill="#ff5f57"/><circle cx="50" cy="25" r="6" fill="#febc2e"/><circle cx="70" cy="25" r="6" fill="#28c840"/>
+  <text x="92" y="30" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#8d96a0">welltur/resultados.ipynb</text>
+  <rect x="421" y="11" width="161" height="28" rx="14" fill="#3fb950" fill-opacity=".14"/>
+  <text x="501.5" y="30" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#3fb950">MILSET Brasil 2027</text>
+  <rect class="bar" x="1" y="49" width="598" height="3" fill="#3fb950"/>
+
+  <g class="in" style="--t:.15s">
+    <circle cx="38" cy="86" r="5" fill="#3fb950"/>
+    <text x="52" y="91" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700" fill="#3fb950">2026 · Bienestar + datos</text>
+  </g>
+  <text class="in" style="--t:.25s" x="30" y="140" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.5" fill="#e6edf3">WELLTUR</text>
+  <text class="in" style="--t:.35s" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8d96a0"><tspan x="32" y="172">Recomendaciones de bienestar pensadas para</tspan><tspan x="32" y="195">personas reales y destinos locales.</tspan></text>
+  <g class="in" style="--t:.45s"><rect x="32" y="214" width="75" height="30" rx="15" fill="#161b22" stroke="#30363d"/><text x="69.5" y="234" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">Python</text><rect x="115" y="214" width="124" height="30" rx="15" fill="#161b22" stroke="#30363d"/><text x="177" y="234" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">scikit-learn</text><rect x="247" y="214" width="83" height="30" rx="15" fill="#161b22" stroke="#30363d"/><text x="288.5" y="234" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">Flutter</text><rect x="338" y="214" width="83" height="30" rx="15" fill="#161b22" stroke="#30363d"/><text x="379.5" y="234" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">FastAPI</text></g>
+  <text class="in" style="--t:.55s" x="568" y="276" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#d2a8ff">Ver proyecto →</text>
+</svg>
