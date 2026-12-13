@@ -20,7 +20,7 @@ jobs:
           feed_list: "https://tinnlaroli.dev/blog/rss.xml"
           max_post_count: 4
           date_format: "dd/mm/yyyy"
-          template: "- **[$title]($url)** <sub>· $date</sub><br><sub>$description</sub>$newline"
+          template: "$newline- **[$title]($url)** <sub>· $date</sub><br><sub>$description</sub>"
           commit_message: "Actualizar entradas del blog"
           committer_username: "tinnlaroli"
           committer_email: "tinnlaroli@users.noreply.github.com"
