@@ -90,8 +90,8 @@ tinnlaroli:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=tinnlaroli&custom_title=Actividad%20en%20GitHub&hide=stars,issues&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=bc8cff&icon_color=3fb950&text_color=e6edf3&ring_color=bc8cff&border_radius=14">
-    <img height="170" alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=tinnlaroli&custom_title=Actividad%20en%20GitHub&hide=stars,issues&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=f6f8fa&title_color=8250df&icon_color=1a7f37&text_color=1f2328&ring_color=8250df&border_radius=14">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=tinnlaroli&custom_title=Actividad%20en%20GitHub&hide=stars,issues&hide_rank=true&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=bc8cff&icon_color=3fb950&text_color=e6edf3&ring_color=bc8cff&border_radius=14">
+    <img height="170" alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=tinnlaroli&custom_title=Actividad%20en%20GitHub&hide=stars,issues&hide_rank=true&show_icons=true&count_private=true&hide_border=true&bg_color=f6f8fa&title_color=8250df&icon_color=1a7f37&text_color=1f2328&ring_color=8250df&border_radius=14">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tinnlaroli&layout=compact&langs_count=8&custom_title=Lenguajes%20m%C3%A1s%20usados&hide_border=true&bg_color=0d1117&title_color=bc8cff&text_color=e6edf3&border_radius=14">
