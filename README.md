@@ -120,6 +120,10 @@ tinnlaroli:
 Escribo sobre lo que aprendo construyendo. Lo último en [tinnlaroli.dev/blog](https://tinnlaroli.dev/blog/):
 
 <!-- BLOG-POST-LIST:START -->
+- **[Buscar estadías: cien correos, muchos silencios y un sí](https://tinnlaroli.dev/blog/buscar-estadias/)** <sub>· 13/12/2026</sub><br><sub>Lo que nadie te cuenta de buscar estadías saliendo de la uni. Los rechazos, la espera, el cuatrimestre, irte de tu estado y defender un proyecto que aún no empieza.</sub>
+
+- **[Mi camino en ExpoCiencias: de un tercer lugar que no pude ir a MILSET Brasil](https://tinnlaroli.dev/blog/mi-camino-en-expociencias/)** <sub>· 13/12/2026</sub><br><sub>Desde la prepa hasta el pase a MILSET Brasil 2027. Los proyectos, los tropiezos, la gente y la razón por la que elegí la UTCV.</sub>
+
 - **[Cómo rehice mi portafolio con Astro](https://tinnlaroli.dev/blog/como-rehice-mi-portafolio/)** <sub>· 12/12/2026</sub><br><sub>Rutas bilingües, imágenes optimizadas, accesibilidad y algunos detalles interactivos. Lo que cambié y por qué.</sub>
 <!-- BLOG-POST-LIST:END -->
 
