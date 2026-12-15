@@ -120,11 +120,13 @@ tinnlaroli:
 Escribo sobre lo que aprendo construyendo. Lo último en [tinnlaroli.dev/blog](https://tinnlaroli.dev/blog/):
 
 <!-- BLOG-POST-LIST:START -->
+- **[De 40 horas a 5 minutos: automatizar el alta de tiendas en un ERP multi-inquilino](https://tinnlaroli.dev/blog/automatizar-tiendas-multi-inquilino/)** <sub>· 14/12/2026</sub><br><sub>Mi estadía en MDSystems: convertir un alta manual en un flujo automático con PHP, MySQL y Mercado Pago. Sesiones que se mezclaban, un hosting que dijo que no y una base por cliente.</sub>
+
+- **[Cómo funciona WELLTUR: recomendar bienestar sin fingir que somos psicólogos](https://tinnlaroli.dev/blog/como-funciona-welltur/)** <sub>· 14/12/2026</sub><br><sub>Por dentro del módulo de bienestar de SMARTUR: 137 encuestas, 1,121 negocios locales, un modelo bayesiano y una regla: el estrés solo reordena lo que tú pediste.</sub>
+
+- **[Volver a levantar KALEV dos años después: lo que hice bien y lo que hoy haría distinto](https://tinnlaroli.dev/blog/kalev-revisitado/)** <sub>· 14/12/2026</sub><br><sub>Mi primer proyecto pensado en sus usuarios: VARK, juegos en Android y un panel en Angular. Lo reviví en local para el portafolio y revisé nuestro código con ojos de ahora.</sub>
+
 - **[Buscar estadías: cien correos, muchos silencios y un sí](https://tinnlaroli.dev/blog/buscar-estadias/)** <sub>· 13/12/2026</sub><br><sub>Lo que nadie te cuenta de buscar estadías saliendo de la uni. Los rechazos, la espera, el cuatrimestre, irte de tu estado y defender un proyecto que aún no empieza.</sub>
-
-- **[Mi camino en ExpoCiencias: de un tercer lugar que no pude ir a MILSET Brasil](https://tinnlaroli.dev/blog/mi-camino-en-expociencias/)** <sub>· 13/12/2026</sub><br><sub>Desde la prepa hasta el pase a MILSET Brasil 2027. Los proyectos, los tropiezos, la gente y la razón por la que elegí la UTCV.</sub>
-
-- **[Cómo rehice mi portafolio con Astro](https://tinnlaroli.dev/blog/como-rehice-mi-portafolio/)** <sub>· 12/12/2026</sub><br><sub>Rutas bilingües, imágenes optimizadas, accesibilidad y algunos detalles interactivos. Lo que cambié y por qué.</sub>
 <!-- BLOG-POST-LIST:END -->
 
 ---
