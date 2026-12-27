@@ -120,13 +120,13 @@ tinnlaroli:
 Escribo sobre lo que aprendo construyendo. Lo último en [tinnlaroli.dev/blog](https://tinnlaroli.dev/blog/):
 
 <!-- BLOG-POST-LIST:START -->
+- **[Cuándo mostrar un ✓: cómo hice Cotar](https://tinnlaroli.dev/blog/como-hice-cotar/)** <sub>· 26/12/2026</sub><br><sub>Una app para ordenar las fotos de una obra. Lo difícil no fue subirlas, sino saber cuándo decir que ya están guardadas.</sub>
+
+- **[Tu banco ya te avisa: cómo hice MiVaro](https://tinnlaroli.dev/blog/como-hice-mivaro/)** <sub>· 26/12/2026</sub><br><sub>Una app de finanzas que lee la notificación del banco en tu teléfono, sin contraseñas ni servidor. Y qué pasó cuando Android dejó de pasarle los avisos.</sub>
+
 - **[De 40 horas a 5 minutos: automatizar el alta de tiendas en un ERP multi-inquilino](https://tinnlaroli.dev/blog/automatizar-tiendas-multi-inquilino/)** <sub>· 14/12/2026</sub><br><sub>Mi estadía en MDSystems: convertir un alta manual en un flujo automático con PHP, MySQL y Mercado Pago. Sesiones que se mezclaban, un hosting que dijo que no y una base por cliente.</sub>
 
 - **[Cómo funciona WELLTUR: recomendar bienestar sin fingir que somos psicólogos](https://tinnlaroli.dev/blog/como-funciona-welltur/)** <sub>· 14/12/2026</sub><br><sub>Por dentro del módulo de bienestar de SMARTUR: 137 encuestas, 1,121 negocios locales, un modelo bayesiano y una regla: el estrés solo reordena lo que tú pediste.</sub>
-
-- **[Volver a levantar KALEV dos años después: lo que hice bien y lo que hoy haría distinto](https://tinnlaroli.dev/blog/kalev-revisitado/)** <sub>· 14/12/2026</sub><br><sub>Mi primer proyecto pensado en sus usuarios: VARK, juegos en Android y un panel en Angular. Lo reviví en local para el portafolio y revisé nuestro código con ojos de ahora.</sub>
-
-- **[Buscar estadías: cien correos, muchos silencios y un sí](https://tinnlaroli.dev/blog/buscar-estadias/)** <sub>· 13/12/2026</sub><br><sub>Lo que nadie te cuenta de buscar estadías saliendo de la uni. Los rechazos, la espera, el cuatrimestre, irte de tu estado y defender un proyecto que aún no empieza.</sub>
 <!-- BLOG-POST-LIST:END -->
 
 ---
